@@ -2,28 +2,28 @@
 A module management tool for FoundryVTT.
 
 ## Features
-### Module Presets
+### [Module Presets](https://github.com/thejoester/bbmm/wiki/Module-Presets)
 - Save module state (enabled/disabled) as a preset.
 - Load / update / delete preset.
 - Export module state to .json.
 - import .json to preset.
-### Settings Presets
+### [Settings Presets](https://github.com/thejoester/bbmm/wiki/Settings-Presets)
 - Save settings state as a preset.
 - Load / update / delete preset.
 - Export settings state to .json
 - import .json to preset:
   - Choose which modules or specific settings to import.
-### Settings Sync
+### [Settings Sync](https://github.com/thejoester/bbmm/wiki/Settings-Sync)
 - Allows GM to sync / lock settings for users.
-### Exclude modules & settings
+### [Exclude modules & settings](https://github.com/thejoester/bbmm/wiki/Exclusion-Manager)
 - Add modules to ignore on presets/imports/exports.
 - Add specific setting to ignore on presets/imports/exports.
-### Include hidden Settings
+### [Include hidden Settings](https://github.com/thejoester/bbmm/wiki/Inclusion-Manager)
 - See: Hidden Settings
 - Add hidden settings to always include in presets/imports/exports.
-### Changelog report
+### [Changelog report](https://github.com/thejoester/bbmm/wiki/Changelog-Report)
 - Opens report on login for GM with latest change logs for modules that contain a changelog file.
-### Macros
+### [Macros](https://github.com/thejoester/bbmm/wiki/Macros)
 
 ## Roadmap
 These are some features I hope to add to this module in upcoming updates:
