@@ -15,6 +15,12 @@ A module management tool for FoundryVTT.
   - Choose which modules or specific settings to import.
 ### [Settings Sync](https://github.com/thejoester/bbmm/wiki/Settings-Sync)
 - Allows GM to sync / lock settings for users.
+### [Controls (Key Binds) Sync](https://github.com/thejoester/bbmm/wiki/Controls-Sync)
+- Allows GM to sync keybinds
+  - Click: prompts to select online users to sync key bindings with.
+    - Players need to be connected.
+  - Shift+Click: Soft-Lock sync. Will change users setting but still allow them to change it.
+    - Players do not need to be connected.
 ### [Exclude modules & settings](https://github.com/thejoester/bbmm/wiki/Exclusion-Manager)
 - Add modules to ignore on presets/imports/exports.
 - Add specific setting to ignore on presets/imports/exports.
