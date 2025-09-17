@@ -19,7 +19,7 @@ A module management tool for FoundryVTT.
 - Add modules to ignore on presets/imports/exports.
 - Add specific setting to ignore on presets/imports/exports.
 ### [Include hidden Settings](https://github.com/thejoester/bbmm/wiki/Inclusion-Manager)
-- See: Hidden Settings
+- See: [Hidden Settings](https://github.com/thejoester/bbmm/wiki/Hidden-settings)
 - Add hidden settings to always include in presets/imports/exports.
 ### [Changelog report](https://github.com/thejoester/bbmm/wiki/Changelog-Report)
 - Opens report on login for GM with latest change logs for modules that contain a changelog file.
