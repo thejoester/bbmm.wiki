@@ -6,3 +6,4 @@ The Changelog Report automatically appears when you log into your world if any o
 3. Mark entries as seen/unseen to track which updates you’ve reviewed.
 4. Open the source link to view the original changelog details if needed.
 
+<img width="1238" height="903" alt="image" src="https://github.com/user-attachments/assets/252ce87e-2084-4e3d-94bf-330192de9c8d" />
