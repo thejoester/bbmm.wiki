@@ -24,3 +24,13 @@ A module management tool for FoundryVTT.
 ### Changelog report
 - Opens report on login for GM with latest change logs for modules that contain a changelog file.
 ### Macros
+
+## Roadmap
+These are some features I hope to add to this module in upcoming updates:
+
+### Customize Module List
+- Add tags to modules
+  - Sort/group by tags 
+  - Add personal notes to modules
+- Settings links on module list to module setting
+
