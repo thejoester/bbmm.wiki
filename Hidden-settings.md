@@ -36,10 +36,12 @@ You can preview the data that is stored in these settings using the compendium m
 - Run the macro
 - select module from drop-down on top left:
 <img width="814" height="459" alt="macro-settings-inspector" src="https://github.com/user-attachments/assets/9913f129-956a-4f4e-9a13-734f971c0a4a" />
+
 - It may take a second for data to load depending if the module has large data items.
 - Once data loads you will see the data for this module that is saved in your world. If visibility is Config this means it is visible in the settings menu and BBMM will save/export it by default. If it is Hidden then it will not. you can see the data that is stored in each setting.
   - For some settings the data will be quite large and is not all displayed. Clicking the value field will expand this, and you can copy or collapse it back.
 <img width="1178" height="300" alt="macro-settings-inspector-2" src="https://github.com/user-attachments/assets/1d10346b-7cd4-4a9f-9719-cce1383c8d99" />
+  
   - This should give you an idea based on the setting name (key) and the value.
   - If you are in doubt, leave it out.
 
