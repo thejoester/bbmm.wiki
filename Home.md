@@ -5,6 +5,7 @@ A module management tool for FoundryVTT.
 ### [Enhanced Module Management]()
 - Add notes per module
 - Click to expand and show notes
+- Settings icon opens module settings
 ### [Module Presets](https://github.com/thejoester/bbmm/wiki/Module-Presets)
 - Save module state (enabled/disabled) as a preset.
 - Load / update / delete preset.
@@ -39,5 +40,3 @@ These are some features I hope to add to this module in upcoming updates:
 - Add tags to modules
   - Sort/group by tags 
   - Add personal notes to modules
-- Settings links on module list to module setting
-
