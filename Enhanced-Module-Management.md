@@ -2,6 +2,8 @@
 ### Add Notes
 This feature will let you click an edit button on the module list for each module and enter notes. You can then click any module to expand it and see those notes.
 
+If there are no notes added, it will pull description from module.json. 
+
 <img width="679" height="427" alt="enhanced-module-management1" src="https://github.com/user-attachments/assets/80e9e9fe-6d62-4d0f-a990-50ec05cd97e6" />
 
 ## Link to module Settings
