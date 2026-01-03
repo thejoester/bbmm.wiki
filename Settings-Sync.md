@@ -25,11 +25,11 @@ If feature is disabled in Settings, BBMM will not sync, listen on sockets, or hi
 ### Lock modes explained
 **Hard Lock All** (Solid orange lock) or **Hard Lock Selected** (Blue person with lock)
 
-> Players can’t change the setting; BBMM enforces the GM’s value. If the setting is shown, it will be disabled or visually indicated as controlled.
+> When the GM places a Hard lock on a setting, Players will not be able to see or change the setting; BBMM enforces the GM’s value. 
 
 **Soft Lock** (Orange hollow lock)
 
-> Players can see and adjust the setting temporarily. BBMM will restore the GM value on next refresh/reload or when the GM triggers a sync refresh. Use Soft-lock when you want to allow brief per-session deviations without permanently changing the standard.
+> When the GM places a soft lock on a setting, it updates all players configuration to match. Players can see and adjust the setting, and their change is persistent across reloads and sessions. The GM must change this value, save the change, then re-engage the soft lock before the new value will overwrite the player's change when the player next logs in.
 
 **Unlocked** (white unlocked lock)
 
