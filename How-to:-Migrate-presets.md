@@ -1,4 +1,3 @@
-## How To: Migrate presets
 As of BBMM v0.6.0, module presets and settings presets are no longer stored per-world (local). All presets are now saved in persistent storage (global), which is shared across worlds.
 
 Because of this change, existing presets from older worlds are not migrated automatically. This is intentional, to avoid accidental overwrites and to give you full control over what gets carried forward.
