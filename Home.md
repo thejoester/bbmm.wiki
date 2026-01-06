@@ -19,6 +19,7 @@ A module management tool for FoundryVTT.
 - Add modules and settings to always include in presets/imports/exports.
 ### [Changelog report](https://github.com/thejoester/bbmm/wiki/Changelog-Report)
 - Opens report on login for GM with latest change logs for modules that contain a changelog file.
+### [How to migrate presets after 0.6.0 update](https://github.com/thejoester/bbmm/wiki/How-to:-Migrate-presets)
 ### [Macros](https://github.com/thejoester/bbmm/wiki/Macros)
 
 ## Roadmap
