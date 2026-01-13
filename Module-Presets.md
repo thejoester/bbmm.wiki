@@ -12,5 +12,7 @@ This is useful when you switch between campaigns, test setups, or want to quickl
 
 > [!NOTE]
 > As of v0.6.5 the Import and Export functions for presets have moved to their own section under the settings menu.
+>
+> See: [Import & Export](https://github.com/thejoester/bbmm/wiki/Import-&-Export)
 
-Also see: Exclusion Manager
+Also see: [Exclusion Manager](https://github.com/thejoester/bbmm/wiki/Exclusion-Manager), [Inclusion Manager ](https://github.com/thejoester/bbmm/wiki/Inclusion-Manager)
