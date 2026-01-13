@@ -4,18 +4,15 @@ This is useful when you switch between campaigns, test setups, or want to quickl
 
 ## How it works:
 ### Presets
-- Save Preset: You can save the current settings state into a preset by typing a name and clicking "Save Current".
-- Load Preset: You can load a saved preset by selecting a preset and clicking "Load".
-- Update Preset: If you want to update an existing preset, select the preset and click update, this will save the current settings to the preset.
-- Delete Preset: Deletes the preset (crazy I know!), this is not reversible!
-- Import/Export: Presets are specific to the game world, to use a preset in another game world you can export/import.
-### Import / Export
-- Export: exports current settings state to a .json file. To export a specific preset you must load it first, then export to .json.
-- Import: Imports .json file into a preset. When importing it will let you choose what to import:
-  - "All Settings": imports everything from the .json
-  - "Select Modules": Select which module settings to import.
-  - "Select Settings": Select specific settings to import.
-  - Note: Anything in the Exclusions will not be imported.
-- Note: Once you import the preset, you must choose it and load it for it to be activated.
+- **Save Preset:** You can save the current settings state into a preset by typing a name and clicking "Save Current".
+- **Load Preset:** You can load a saved preset by selecting a preset and clicking "Load".
+- **Update Preset:** If you want to update an existing preset, select the preset and click update, this will save the current settings to the preset.
+- **Rename Preset:** Will prompt for new name, if the new name already exists will prompt to overwrite or rename again.
+- **Delete Preset:** Deletes the preset (crazy I know!), this is not reversible!
 
-Also See: Hidden settings
+> [!NOTE]
+> As of v0.6.5 the Import and Export functions for presets have moved to their own section under the settings menu.
+>
+> See: [Import & Export](https://github.com/thejoester/bbmm/wiki/Import-&-Export)
+
+Also see: [Exclusion Manager](https://github.com/thejoester/bbmm/wiki/Exclusion-Manager), [Inclusion Manager ](https://github.com/thejoester/bbmm/wiki/Inclusion-Manager), [Hidden Settings](https://github.com/thejoester/bbmm/wiki/Hidden-settings)
