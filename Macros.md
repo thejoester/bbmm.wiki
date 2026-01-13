@@ -6,3 +6,10 @@ Big Bad Module Manager macros found in the compendium:
 
 **BBMM: Game Settings Inspector** - Tool to view module settings to see both visible and hidden settings, and their current values. This is a read only tool. May be useful for deciding what to put on inclusion / exclusion manager.
 
+**BBMM Keybind Inspector** - View key-binds to see which binds are set, editable and non-editable.
+
+**BBMM: Reset Changelog** - Resets the changelog seen state to force it to reappear. 
+
+[**Manual Module Preset Migration & Manual Setting Preset Migration**](https://github.com/thejoester/bbmm/wiki/How-to:-Migrate-presets)
+
+
