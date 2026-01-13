@@ -8,7 +8,6 @@ This is useful when you switch between campaigns, test setups, or want to quickl
 - Load Preset: You can load a saved preset by selecting a preset and clicking "Load".
 - Update Preset: If you want to update an existing preset, select the preset and click update, this will save the current module state to the preset.
 - Delete Preset: Deletes the preset (crazy I know!), this is not reversible!
-- Import/Export: Presets are specific to the game world, to use a preset in another game world you can export/import.
 
 > [!NOTE]
 > As of v0.6.5 the Import and Export functions for presets have moved to their own section under the settings menu.
