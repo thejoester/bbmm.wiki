@@ -1,6 +1,9 @@
 > [!NOTE]
 > As of v0.6.5 the Import and Export functions for presets have moved to their own section under the settings menu.
 
+<img width="341" height="318" alt="image" src="https://github.com/user-attachments/assets/a5f0e8b7-ae40-4b25-b349-71682959b92c" />
+
+
 ### Module/Setting Presets
 #### Import:
 - Will import all presets from the selected exported .json file.
