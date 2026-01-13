@@ -7,6 +7,7 @@ This is useful when you switch between campaigns, test setups, or want to quickl
 - Save Preset: You can save the current module states into a preset by typing a name and clicking "Save Current".
 - Load Preset: You can load a saved preset by selecting a preset and clicking "Load".
 - Update Preset: If you want to update an existing preset, select the preset and click update, this will save the current module state to the preset.
+- Rename Preset: Will prompt for new name, if the new name already exists will prompt to overwrite or rename again.
 - Delete Preset: Deletes the preset (crazy I know!), this is not reversible!
 
 > [!NOTE]
