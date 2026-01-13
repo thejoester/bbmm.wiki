@@ -10,9 +10,7 @@ This is useful when you switch between campaigns, test setups, or want to quickl
 - Delete Preset: Deletes the preset (crazy I know!), this is not reversible!
 - Import/Export: Presets are specific to the game world, to use a preset in another game world you can export/import.
 
-### Import / Export
-- Export: exports current module state to a .json file. To export a specific preset you must load it first, then export to .json.
-- Import: Imports .json file into a preset.
-- Note: Once you import the preset, you must choose it and load it for it to be activated.
+> [!NOTE]
+> As of v0.6.5 the Import and Export functions for presets have moved to their own section under the settings menu.
 
 Also see: Exclusion Manager
