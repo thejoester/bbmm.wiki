@@ -1,3 +1,5 @@
+## ⚠ USE THIS TOOL WITH CAUTION ⚠
+
 The Inclusion Manager will let you manually add Hidden settings to ensure they are saved in [Settings Presets and exports](https://github.com/thejoester/bbmm/wiki/Settings-Presets).
 
 This tool should be used with a bit of caution! Please see [Hidden settings](https://github.com/thejoester/bbmm/wiki/Hidden-settings) for more information!
