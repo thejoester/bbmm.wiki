@@ -4,4 +4,4 @@ Please see the [Hidden settings page](https://github.com/thejoester/bbmm/wiki/Hi
 
 This tool will allow the GM to manually add a lock or soft-lock (see Settings Sync) to hidden client settings.
 
-<img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/41e37382-02c0-4e2e-a071-9af084df445d" />
+<img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/41e37382-02c0-4e2e-a071-9af084df445d" />
