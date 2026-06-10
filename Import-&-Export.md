@@ -3,9 +3,6 @@ Import & Export tool can be found under the Big Bad Module Manager settings, or 
 > [!NOTE]
 > Importing a preset does not load it automatically. After importing you will have to load the preset.
 
-<img width="341" height="318" alt="image" src="https://github.com/user-attachments/assets/a5f0e8b7-ae40-4b25-b349-71682959b92c" />
-
-
 ### Module/Setting Presets
 #### Import:
 - Will import all presets from the selected exported .json file.
