@@ -20,4 +20,4 @@ Import & Export tool can be found under the Big Bad Module Manager settings, or 
 ### Inclusion / Exclusion lists
 - When exporting or importing inclusion/exclusion lists, the entire list will be imported/exported.
 - When importing, it will overwrite the current inclusion/exclusion list.
-
+- You can submit, and also find others inclusion/exclusion lists on the [Github Discussion page](https://github.com/thejoester/bbmm/discussions/categories/inclusion-exclusion-submissions)!
