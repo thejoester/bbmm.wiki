@@ -19,7 +19,4 @@ A module management tool for FoundryVTT.
 ### [Inclusion & Exclusion Manager](https://github.com/thejoester/bbmm/wiki/Inclusion-%5C-Exclusion-Manager)
 - Add modules and settings to include or ignore on presets/imports/exports.
 - See Also: [Hidden Settings](https://github.com/thejoester/bbmm/wiki/Hidden-settings)
-
-
-### [How to migrate presets after 0.6.0 update](https://github.com/thejoester/bbmm/wiki/How-to:-Migrate-presets)
 ### [Macros](https://github.com/thejoester/bbmm/wiki/Macros)
