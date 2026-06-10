@@ -14,18 +14,10 @@ A module management tool for FoundryVTT.
 - Save / Load module state (enabled/disabled) as a preset.
 ### [Settings Presets](https://github.com/thejoester/bbmm/wiki/Settings-Presets)
 - Save / Load settings state as a preset.
-### [Exclude modules & settings](https://github.com/thejoester/bbmm/wiki/Exclusion-Manager)
-- Add modules and settings to ignore on presets/imports/exports.
-### [Include modules & settings](https://github.com/thejoester/bbmm/wiki/Inclusion-Manager)
-- See: [Hidden Settings](https://github.com/thejoester/bbmm/wiki/Hidden-settings)
-- Add modules and settings to always include in presets/imports/exports.
+### [Inclusion & Exclusion Manager](https://github.com/thejoester/bbmm/wiki/Inclusion-%5C-Exclusion-Manager)
+- Add modules and settings to include or ignore on presets/imports/exports.
+- See Also: [Hidden Settings](https://github.com/thejoester/bbmm/wiki/Hidden-settings)
+
 
 ### [How to migrate presets after 0.6.0 update](https://github.com/thejoester/bbmm/wiki/How-to:-Migrate-presets)
 ### [Macros](https://github.com/thejoester/bbmm/wiki/Macros)
-
-## Roadmap
-These are some features I hope to add to this module in upcoming updates:
-
-### Customize Module List
-- Add tags to modules
-  - Sort/group by tags 
