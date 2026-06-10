@@ -16,7 +16,7 @@ Please see [Hidden settings](https://github.com/thejoester/bbmm/wiki/Hidden-sett
 ### Other Notes
 - If a setting text is in Orange, that signals that the data for that setting is larger, indicating there is a higher chance that it contains data that may not be recommended to include. Please see Hidden settings for more information!
 
-<img width="922" height="787" alt="image" src="https://github.com/user-attachments/assets/f5661074-1482-4de8-a342-e148bf61faee" />
+<img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/f5661074-1482-4de8-a342-e148bf61faee" />
 
 
-<img width="1204" height="724" alt="image" src="https://github.com/user-attachments/assets/96d5cce5-3376-4dc2-9ce6-88981b4cf7c2" />
+<img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/96d5cce5-3376-4dc2-9ce6-88981b4cf7c2" />
