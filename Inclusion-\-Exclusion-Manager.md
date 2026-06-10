@@ -1,7 +1,8 @@
 ## ⚠ USE THIS TOOL WITH CAUTION ⚠
 Please see [Hidden settings](https://github.com/thejoester/bbmm/wiki/Hidden-settings) for more information!
 
-*As of v0.7.0 The Inclusions and Exclusions managers have been merged into one tool.
+> [!NOTE]
+> *As of v0.7.0 The Inclusions and Exclusions managers have been merged into one tool.
 
 ### Exclusions
 - Excluding a setting or module will ensure that these settings / modules will NOT be included in any export, or preset.
