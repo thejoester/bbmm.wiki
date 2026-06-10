@@ -1,5 +1,7 @@
+Import & Export tool can be found under the Big Bad Module Manager settings, or from the "BBMM" menu on the settings & module management windows. 
+
 > [!NOTE]
-> As of v0.6.5 the Import and Export functions for presets have moved to their own section under the settings menu.
+> Importing a preset does not load it automatically. After importing you will have to load the preset.
 
 <img width="341" height="318" alt="image" src="https://github.com/user-attachments/assets/a5f0e8b7-ae40-4b25-b349-71682959b92c" />
 
