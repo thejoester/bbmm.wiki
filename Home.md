@@ -16,6 +16,8 @@ A module management tool for FoundryVTT.
 - Save / Load module state (enabled/disabled) as a preset.
 ### [Settings Presets](https://github.com/thejoester/bbmm/wiki/Settings-Presets)
 - Save / Load settings state as a preset.
+### [Lock Manager](https://github.com/thejoester/bbmm/wiki/Lock-Manager)
+- Manage user scoped setting locks. 
 ### [Inclusion & Exclusion Manager](https://github.com/thejoester/bbmm/wiki/Inclusion-%5C-Exclusion-Manager)
 - Add modules and settings to include or ignore on presets/imports/exports.
 - See Also: [Hidden Settings](https://github.com/thejoester/bbmm/wiki/Hidden-settings)
