@@ -1,4 +1,8 @@
+# Lock Manager
+
 Browse, lock, and manage user/client-scoped settings from a single window, including hidden settings not visible in the normal settings panel.
+
+Open it from the **Settings Locks** tab in the [BBMM Toolbox](https://github.com/thejoester/bbmm/wiki#bbmm-toolbox).
 
 ---
 
@@ -8,15 +12,14 @@ Locking a setting to an incorrect value (especially objects or JSON data) can br
 
 ## The Lock Manager window
 
-The first time you open the Lock Manager each session, a warning dialog will appear. Click **I understand, open it** to proceed.
-
 The Lock Manager shows all settings that currently have a lock or soft lock applied, and the value that it is locked to.
 
 - **Lock Type** - shows whether the setting is **Locked** (enforced, users cannot change it) or **Soft Locked** (resets to the locked value on save/sync, but users can change it). Use the dropdown to switch between the two.
 - **Locked Value** - the value the setting is locked to.
-- **Players** - shows **All Players** if the lock applies to all non-GM users, or **N of M players** if it applies only to specific players.
-- **Unlock** - removes the lock from that setting immediately.
+- **Edit** - opens the lock editor for that setting, the same editor you get from clicking a lock in the settings window. From here you can change the locked value, switch between Hard and Soft lock, or remove the lock.
 - **Add Lock(s)** - opens the Add Locks window (see below).
+
+Locks always apply to every non-GM player.
 
 ## Adding locks
 
