@@ -30,7 +30,7 @@ A module management tool for FoundryVTT.
     - Create tags and subtags and assign them to modules for grouping and filtering.
   - ### [Import / Export](https://github.com/thejoester/bbmm/wiki/Import-%5C-Export)
     - Export / import module presets, settings presets, inclusion/exclusion lists, module tags, and keybindings.
-  - ### [Utility Macros](https://github.com/thejoester/bbmm/wiki/Macros)
+  - ### [Utility Macros](https://github.com/thejoester/bbmm/wiki/Utility-Macros)
 ### [Settings Sync](https://github.com/thejoester/bbmm/wiki/Settings-Sync)
 - Allows GM to sync / lock settings for users.
 ### [Controls (Key Binds) Sync](https://github.com/thejoester/bbmm/wiki/Controls-Sync)
