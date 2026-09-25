@@ -16,6 +16,3 @@ Big Bad Module Manager ships a set of GM utility macros in the `bbmm-macros` com
 
 **BBMM: Reset Changelog** - Resets the changelog "seen" state to force the changelog report to reappear.
 
-## Related
-
-- [How to: Migrate presets](https://github.com/thejoester/bbmm/wiki/How-to:-Migrate-presets) - migrating older module and settings presets.
