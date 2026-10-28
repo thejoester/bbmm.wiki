@@ -49,7 +49,7 @@ If you don't want this check at all, turn off **Alert on Settings Drift** in BBM
 
 **Issue:** you are constantly alerted about the same setting(s) every session
 
-Resolution: Consider adding this setting to exclusions, or remove it from exclusions as it may not need to be saved in a preset. If you would like help or advice about a particular setting, you can [open an issue on my Github page](https://github.com/thejoester/bbmm/issues).
+**Resolution:** Consider adding this setting to exclusions, or remove it from inclusions as it may be a setting that should not be saved in a preset. If you would like help or advice about a particular setting, you can [open an discussion post on my Github page](https://github.com/thejoester/bbmm/discussions/categories/general).
 
 > If the same setting(s) come up as changed every single session, that is a sign the setting may not belong in your preset. Some settings store data that is transient, changing with world state, for example the World Time or the Combat Tracker data. When a setting keeps alerting every new session, consider removing it from the preset instead of re-saving it each load.
 
