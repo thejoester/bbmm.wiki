@@ -2,7 +2,7 @@ Since keybinds are client settings by default, any time cache is cleared, or a n
 
 Pick any registered keybinding (Core or from a module), then either clear the binding, or set it to a key you prefer.
 
-You'll find it as the **Keybind Locks** tab in the [BBMM Toolbox](https://github.com/thejoester/bbmm/wiki/BBMM-Toolbox).
+You'll find it as the **Keybind Locks** tab in the [BBMM Toolbox](https://github.com/thejoester/bbmm/wiki#bbmm-toolbox).
 
 ## Lock types
 
