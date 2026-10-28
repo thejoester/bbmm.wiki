@@ -10,7 +10,8 @@ This matters most for the cache-clear case. If you're relying on a preset to res
 
 ## Why am I seeing this?
 
-![Settings change alert](modules/bbmm/assets/readme/settings-change-alert.webp)
+![Settings Changed Alert](
+https://github.com/thejoester/bbmm/blob/main/assets/readme/settings-change-alert.webp)
 
 BBMM is warning you because your current settings no longer match the settings preset you last saved or loaded. The alert tells you which preset was last loaded or saved, and how many settings differ, and lets you decide what to do about it.
 
@@ -37,7 +38,7 @@ The alert gives you a few actions:
 
 If you don't want this check at all, turn off **Alert on Settings Drift** in BBMM's module settings. It is on by default.
 
-![Alert on Settings Drift setting](modules/bbmm/assets/readme/settings-drift-alert.webp)
+![Setting](https://github.com/thejoester/bbmm/blob/main/assets/readme/settings-drift-alert.webp?raw=true)
 
 ## Troubleshooting
 
