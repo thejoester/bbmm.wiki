@@ -4,6 +4,8 @@ Pick any registered keybinding (Core or from a module), then either clear the bi
 
 You'll find it as the **Keybind Locks** tab in the [BBMM Toolbox](https://github.com/thejoester/bbmm/wiki#bbmm-toolbox).
 
+<img width="1252" height="694" alt="image" src="https://github.com/user-attachments/assets/f70dccab-e334-4cdf-a2a0-3ae2bc1b6317" />
+
 ## Lock types
 
 **Clear (unbind)**
