@@ -41,16 +41,18 @@ If you don't want this check at all, turn off **Alert on Settings Drift** in BBM
 
 ## Troubleshooting
 
-**Issue: you are alerted to a changed setting immediately after applying a preset**
+**Issue:** you are alerted to a changed setting immediately after applying a preset
+
+**Resolution:** Load the preset, then immediately update it.
 
 > Some settings store structured data rather than a simple toggle or a single choice. A system or module update can change the shape of that data or its default values, so your live value no longer matches what the preset captured, even though you never touched the setting. When that happens, updating the preset re-captures the current shape and clears the alert.
 
-**Issue: you are constantly alerted about the same setting(s) every session**
+**Issue:** you are constantly alerted about the same setting(s) every session
+
+Resolution: Consider adding this setting to exclusions, or remove it from exclusions as it may not need to be saved in a preset. If you would like help or advice about a particular setting, you can [open an issue on my Github page](https://github.com/thejoester/bbmm/issues).
 
 > If the same setting(s) come up as changed every single session, that is a sign the setting may not belong in your preset. Some settings store data that is transient, changing with world state, for example the World Time or the Combat Tracker data. When a setting keeps alerting every new session, consider removing it from the preset instead of re-saving it each load.
 
-If you would like help or advice about a particular setting, you can [open an issue on my Github page](https://github.com/thejoester/bbmm/issues).
-
 ## See Also
 
-[[Settings Presets]], [[Hidden settings]], [[Inclusion / Exclusion Manager]]
+[Settings Presets](https://github.com/thejoester/bbmm/wiki/Settings-Presets), [Hidden settings](https://github.com/thejoester/bbmm/wiki/Hidden-settings), [Inclusion / Exclusion Manager](https://github.com/thejoester/bbmm/wiki/Inclusion-%5C-Exclusion-Manager)
