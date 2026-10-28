@@ -19,10 +19,14 @@ A module management tool for FoundryVTT.
   - ### [Settings Presets](https://github.com/thejoester/bbmm/wiki/Settings-Presets)
     - Save / Load settings state as a preset.
     - GMs manage shared world presets; players get their own personal presets that affect only their own settings.
+  - ### [Setting Change Alerts](https://github.com/thejoester/bbmm/wiki/Settings-Change-Alerts)
+    - Get alerted when a setting changes and differs from your last saved or loaded settings preset. 
   - ### [Lock Presets](https://github.com/thejoester/bbmm/wiki/Lock-Preset-Manager)
     - Save a set of setting locks as a preset and apply it in any world.
   - ### [Lock Manager](https://github.com/thejoester/bbmm/wiki/Lock-Manager)
     - Manage user scoped setting locks. 
+  - ### [Keybind Locks](https://github.com/thejoester/bbmm/wiki/Keybind-Locks)
+    - Manage keybind locks.
   - ### [Inclusion & Exclusion Manager](https://github.com/thejoester/bbmm/wiki/Inclusion-%5C-Exclusion-Manager)
     - Add modules and settings to include or ignore on presets/imports/exports.
     - See Also: [Hidden Settings](https://github.com/thejoester/bbmm/wiki/Hidden-settings)
